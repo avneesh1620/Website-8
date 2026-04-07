@@ -1,0 +1,58 @@
+.sign{
+    padding: 100px 20px;
+}
+
+.sign .border {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.sign .border img {
+    width: 50px;
+    margin-top: -10px;
+}
+
+.sign .input_btn{
+    display: flex;
+    align-items: center;
+    gap: 0;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+.sign .input_btn input{
+    padding: 12px 150px;
+    background-color: rgb(210, 210, 210);
+    border: none;
+}
+
+.sign .input_btn button{
+    padding: 12px 25px;
+    background-color: yellow;
+    border: none;
+}
+
+@media only screen and (max-width: 715px){
+    .sign .input_btn{
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .sign .input_btn input{
+        padding: 12px 150px;
+    }
+}
+
+@media only screen and (max-width: 500px){
+    .sign{
+        padding: 50px 20px;
+    }
+}
+
+@media only screen and (max-width: 480px){
+    .sign .input_btn input{
+        padding: 12px 60px;
+    }
+}

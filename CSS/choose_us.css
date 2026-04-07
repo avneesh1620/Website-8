@@ -1,0 +1,84 @@
+.choose{
+    margin-top: 70px;
+    margin-bottom: 70px;
+}
+
+.choose .border {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.choose .border img {
+    width: 50px;
+    margin-top: -10px;
+}
+
+.choose .top_card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 160px;
+    margin-top: 100px;
+}
+
+.choose .top_card .card1,
+.choose .bottom_card .card1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+.choose .top_card .card1 img,
+.choose .bottom_card .card1 img{
+    width: 300px;
+}
+
+.choose .bottom_card{
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 160px;
+}
+
+
+@media only screen and (max-width: 800px){
+
+    .choose{
+        padding: 0px 20px;
+    }
+
+    .choose .top_card{
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 60px;
+    }
+
+    .choose .top_card .card1{
+        width: 100%;
+    }
+
+    .choose .top_card .card1 img{
+        width: 100%;
+    }
+
+    .choose .bottom_card{
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 60px;
+        margin-top: 80px;
+    }
+
+    .choose .bottom_card .card1{
+        width: 100%;
+    }
+
+    .choose .bottom_card .card1 img{
+        width: 100%;
+    }
+}

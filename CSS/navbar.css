@@ -1,0 +1,42 @@
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 35px;
+    border-bottom: 1px solid black;
+}
+
+nav .list{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style-type: none;
+    color: gray;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+nav .icons{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: gray;
+}
+
+nav .icons i{
+    cursor: pointer;
+}
+
+nav .menu{
+    display: none;
+}
+
+@media only screen and (max-width: 1080px){
+    nav .list{
+        display: none;
+    }
+
+    nav .menu{
+        display: block;
+    }
+}

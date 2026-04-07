@@ -1,0 +1,20 @@
+header{
+    padding: 10px 15px;
+    background-color: rgba(0, 0, 0, 0.858);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header button{
+    padding: 10px 15px;
+    background-color: rgb(14, 208, 14);
+    border: none;
+    font-size: 16px;
+    color: white;
+    border-radius: 5px;
+}
+
+header img{
+    width: 150px;
+}

@@ -1,0 +1,51 @@
+footer{
+    background-color: black;
+    padding: 80px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+footer .list{
+    color: white;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+footer .icons{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.bottom{
+    padding: 15px;
+    background-color: rgb(35, 35, 35);
+    display: flex;
+    justify-content: center;
+}
+
+
+@media only screen and (max-width: 1016px){
+    footer{
+        flex-direction: column;
+        align-items: start;
+        gap: 60px;
+    }
+}
+
+
+@media only screen and (max-width: 610px){
+    footer .list{
+        flex-direction: column;
+        align-items: start;
+        gap: 20px;
+    }
+
+    footer .list span{
+        display: none;
+    }
+}
